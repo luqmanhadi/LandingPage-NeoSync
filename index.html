@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="NeoSync — Tools open source untuk import & sinkronisasi data akademik ke Neo Feeder PDDIKTI. Gratis, bebas dipakai semua kampus." />
+  <title>NeoSync — Open Source PDDIKTI Sync Tools</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<nav class="nav" id="nav">
+  <div class="container nav__inner">
+    <a href="#" class="nav__logo">
+      <span class="nav__logo-icon">🔄</span>
+      <span>Neo<span class="text-primary">Sync</span></span>
+    </a>
+    <button class="nav__toggle" id="navToggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav__menu" id="navMenu">
+      <li><a href="#fitur">Fitur</a></li>
+      <li><a href="#cara-kerja">Cara Kerja</a></li>
+      <li><a href="#opensource">Open Source</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="https://github.com" class="btn btn--ghost btn--sm" target="_blank" rel="noopener">GitHub</a></li>
+      <li><a href="#download" class="btn btn--primary btn--sm">Mulai Gratis</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<header class="hero">
+  <div class="container hero__inner">
+    <div class="hero__badge">
+      <span class="badge badge--green">100% Open Source</span>
+      <span class="badge badge--blue">Gratis Selamanya</span>
+      <span class="badge badge--purple">MIT License</span>
+    </div>
+    <h1 class="hero__title">
+      Sinkronisasi Data PDDIKTI<br />
+      <span class="text-gradient">Tanpa Ribet, Tanpa Biaya.</span>
+    </h1>
+    <p class="hero__subtitle">
+      Tools <strong>open source</strong> untuk import, validasi, dan sinkronisasi data akademik
+      kampus ke <strong>Neo Feeder PDDIKTI</strong>. Bebas dipakai semua kampus —
+      PTN, PTS, politeknik, akademi. <strong>Gratis, tanpa lock-in vendor.</strong>
+    <div class="hero__cta">
+      <a href="#download" class="btn btn--primary btn--lg">
+        🚀 Mulai Pakai Gratis
+      </a>
+      <a href="https://github.com" class="btn btn--ghost btn--lg" target="_blank" rel="noopener">
+        ⭐ Lihat di GitHub
+      </a>
+    </div>
+    <div class="hero__stats">
+      <div class="stat">
+        <div class="stat__num">0</div>
+        <div class="stat__label">Rupiah biaya lisensi</div>
+      </div>
+      <div class="stat">
+        <div class="stat__num">∞</div>
+        <div class="stat__label">Kampus bisa pakai</div>
+      </div>
+      <div class="stat">
+        <div class="stat__num">10+</div>
+        <div class="stat__label">Kategori data PDDIKTI</div>
+      </div>
+      <div class="stat">
+        <div class="stat__num">100%</div>
+        <div class="stat__label">Kode terbuka</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero__bg"></div>
+</header>
+
+<!-- ===== PROBLEM ===== -->
+<section class="section section--alt">
+  <div class="container">
+    <div class="section__header">
+      <span class="eyebrow">Kenapa ada?</span>
+      <h2>Operator PDDIKTI capek. Kampus bayar mahal.</h2>
+      <p class="section__desc">
+        Selama ini tools pelaporan PDDIKTI itu berbayar & closed source.
+        Kampus kecil gak mampu. Operator input manual sampai malam.
+        Itu kenapa kami bikin alternatif open source-nya.
+      </p>
+    </div>
+    <div class="grid grid--3">
+      <div class="card card--problem">
+        <div class="card__icon">💸</div>
+        <h3>Tools berbayar mahal</h3>
+        <p>Vendor menagih per-mahasiswa. Kampus kecil & baru gak mampu. Pindah vendor = migrasi data neraka.</p>
+      </div>
+      <div class="card card--problem">
+        <div class="card__icon">🔁</div>
+        <h3>Input manual berulang</h3>
+        <p>Data dari SIAKAD formatnya beda dari skema PDDIKTI. Operator mapping manual di Excel, input satu-satu di Neo Feeder.</p>
+      </div>
+      <div class="card card--problem">
+        <div class="card__icon">🔒</div>
+        <h3>Lock-in vendor</h3>
+        <p>Tools closed source. Kampus tergantung vendor buat update. Gak bisa kustomisasi. Gak transparan keamanannya.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SOLUTION / FEATURES ===== -->
+<section class="section" id="fitur">
+  <div class="container">
+    <div class="section__header">
+      <span class="eyebrow">Solusi</span>
+      <h2>Satu tools, semua proses pelaporan.</h2>
+      <p class="section__desc">
+        Dari Excel ke Neo Feeder ke PDDIKTI — semua dalam satu alur.
+        Import massal, validasi otomatis, sinkronisasi, monitoring. Gratis & open source.
+      </p>
+    </div>
+    <div class="grid grid--2">
+      <div class="card card--feature">
+        <div class="card__icon card__icon--blue">📥</div>
+        <h3>Import Massal Excel</h3>
+        <p>Upload ribuan baris data sekaligus dari file Excel. Format mengikuti template PDDIKTI. Gak perlu input satu-satu di Neo Feeder.</p>
+        <ul class="card__list">
+          <li>✅ Support .xlsx & .xls</li>
+          <li>✅ 10+ kategori data (Mahasiswa, Dosen, KRS, Nilai, dll)</li>
+          <li>✅ Preview data sebelum diproses</li>
+          <li>✅ Download template per kategori</li>
+        </ul>
+      </div>
+      <div class="card card--feature">
+        <div class="card__icon card__icon--green">✓</div>
+        <h3>Validasi & Mapping Otomatis</h3>
+        <p>Cek struktur field, tipe data, field wajib, referensi, duplikasi — semua otomatis sebelum dikirim ke Neo Feeder. Mapping field Excel → Neo Feeder configurable.</p>
+        <ul class="card__list">
+          <li>✅ Validasi vs skema PDDIKTI</li>
+          <li>✅ Status per baris: valid / warning / error</li>
+          <li>✅ Saran perbaikan per error</li>
+          <li>✅ Edit data langsung di UI</li>
+        </ul>
+      </div>
+      <div class="card card--feature">
+        <div class="card__icon card__icon--purple">🔄</div>
+        <h3>Sinkronisasi ke Neo Feeder</h3>
+        <p>Kirim data tervalidasi langsung ke Neo Feeder via API. Batch processing untuk dataset besar. Retry record gagal tanpa re-sync semua.</p>
+        <ul class="card__list">
+          <li>✅ Integrasi API Neo Feeder (SOAP/XML-RPC)</li>
+          <li>✅ Batch processing (chunk 25-100 record)</li>
+          <li>✅ Retry record gagal</li>
+          <li>✅ Cancel sync yang sedang jalan</li>
+        </ul>
+      </div>
+      <div class="card card--feature">
+        <div class="card__icon card__icon--orange">📊</div>
+        <h3>Monitoring & Log</h3>
+        <p>Pantau status per record — sukses, gagal, pending. History sinkronisasi, log aktivitas, export laporan. Audit trail untuk akreditasi.</p>
+        <ul class="card__list">
+          <li>✅ Dashboard ringkasan real-time</li>
+          <li>✅ Detail error + pesan dari Neo Feeder</li>
+          <li>✅ History & log aktivitas</li>
+          <li>✅ Export laporan (CSV)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== HOW IT WORKS ===== -->
+<section class="section section--alt" id="cara-kerja">
+  <div class="container">
+    <div class="section__header">
+      <span class="eyebrow">Cara Kerja</span>
+      <h2>Dari Excel ke PDDIKTI, 3 langkah.</h2>
+      <p class="section__desc">
+        Alurnya simpel. Operator kampus gak perlu paham API, SOAP, atau XML.
+        Cukup siapkan Excel, import, validasi, sync.
+      </p>
+    </div>
+    <div class="flow">
+      <div class="flow__step">
+        <div class="flow__num">01</div>
+        <div class="flow__icon">📋</div>
+        <h3>Siapkan & Import</h3>
+        <p>Export data dari SIAKAD kampus ke Excel. Upload ke Open Feeder. Sistem baca & parse otomatis.</p>
+      </div>
+      <div class="flow__arrow">→</div>
+      <div class="flow__step">
+        <div class="flow__num">02</div>
+        <div class="flow__icon">✓</div>
+        <h3>Validasi & Mapping</h3>
+        <p>Sistem cek struktur, tipe data, field wajib, referensi, duplikasi. Tampilkan error + saran perbaikan.</p>
+      </div>
+      <div class="flow__arrow">→</div>
+      <div class="flow__step">
+        <div class="flow__num">03</div>
+        <div class="flow__icon">🚀</div>
+        <h3>Sinkron & Pantau</h3>
+        <p>Kirim data tervalidasi ke Neo Feeder. Pantau status per record. Retry yang gagal. Selesai.</p>
+      </div>
+    </div>
+    <div class="flow__diagram">
+      <div class="flow__chain">
+        <span class="flow__chip">SIAKAD Kampus</span>
+        <span class="flow__sep">→</span>
+        <span class="flow__chip flow__chip--highlight">Open Feeder</span>
+        <span class="flow__sep">→</span>
+        <span class="flow__chip">Neo Feeder</span>
+        <span class="flow__sep">→</span>
+        <span class="flow__chip">PDDIKTI Pusat</span>
+      </div>
+      <p class="flow__note">Open Feeder = jembatan antara data kampus & gerbang resmi DIKTI. Tidak bypass ke PDDIKTI langsung.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MCP HIGHLIGHT ===== -->
+<section class="section">
+  <div class="container">
+    <div class="mcp-banner">
+      <div class="mcp-banner__content">
+        <span class="eyebrow">Bonus: MCP Integration</span>
+        <h2>Otomatisasi pakai AI Agent.</h2>
+        <p>
+          Open Feeder bisa jadi <strong>MCP server</strong> — jadi AI agent (Claude, dll) bisa panggil tools-nya.
+          Operator cukup chat: <em>"sync data KRS semester genap"</em> — AI handle import, validasi, sync, monitoring.
+        </p>
+        <ul class="card__list">
+          <li>🤖 15+ tools MCP (configure, import, validate, sync, monitor)</li>
+          <li>💬 Chat-based workflow, bukan klik-klik manual</li>
+          <li>🔧 Auto-retry & saran perbaikan error</li>
+        </ul>
+      </div>
+      <div class="mcp-banner__visual">
+        <div class="chat-demo">
+          <div class="chat-demo__msg chat-demo__msg--user">Sync data mahasiswa semester genap</div>
+          <div class="chat-demo__msg chat-demo__msg--ai">
+            ✅ Koneksi OK<br/>
+            📥 Import 4.500 baris...<br/>
+            ✓ Validasi: 4.450 valid, 50 error<br/>
+            🔄 Sync: 4.400 sukses, 51 gagal<br/>
+            Mau retry yang gagal?
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== OPEN SOURCE ===== -->
+<section class="section section--dark" id="opensource">
+  <div class="container">
+    <div class="section__header">
+      <span class="eyebrow eyebrow--light">Open Source</span>
+      <h2 class="text-white">Milik kampus, dirawat komunitas.</h2>
+      <p class="section__desc section__desc--light">
+        Kode terbuka. Bebas dipakai, dimodifikasi, didistribusikan.
+        Bebas dari lock-in vendor. Komunitas kampus Indonesia yang maintain.
+      </p>
+    </div>
+    <div class="grid grid--3">
+      <div class="card card--dark">
+        <div class="card__icon">🔓</div>
+        <h3>Gratis & Bebas</h3>
+        <p>Lisensi MIT. Pakai untuk apa pun — kampus, komunitas, komersial. Tanpa batasan fitur, tanpa watermark, tanpa phone home.</p>
+      </div>
+      <div class="card card--dark">
+        <div class="card__icon">🏗️</div>
+        <h3>Self-Hosted</h3>
+        <p>Deploy di server kampus sendiri. Data gak keluar ke pihak ketiga. Docker Compose — <code>docker compose up</code> dan jalan.</p>
+      </div>
+      <div class="card card--dark">
+        <div class="card__icon">🤝</div>
+        <h3>Kontribusi Terbuka</h3>
+        <p>Kampus, operator, developer — siapapun bisa kontribusi kode, dokumentasi, template. Komunitas yang maintain, bukan satu vendor.</p>
+      </div>
+    </div>
+    <div class="opensource-cta">
+      <a href="https://github.com" class="btn btn--primary btn--lg" target="_blank" rel="noopener">
+        ⭐ Fork di GitHub
+      </a>
+      <a href="#download" class="btn btn--ghost btn--lg btn--ghost-light">
+        📦 Download
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== DATA CATEGORIES ===== -->
+<section class="section">
+  <div class="container">
+    <div class="section__header">
+      <span class="eyebrow">Coverage</span>
+      <h2>10+ kategori data PDDIKTI.</h2>
+      <p class="section__desc">
+        Open Feeder mendukung seluruh kategori data yang dilaporkan ke PDDIKTI.
+      </p>
+    </div>
+    <div class="grid grid--4">
+      <div class="chip chip--data">🏛️ Institusi</div>
+      <div class="chip chip--data">📚 Program Studi</div>
+      <div class="chip chip--data">🎓 Mahasiswa</div>
+      <div class="chip chip--data">👨‍🏫 Dosen</div>
+      <div class="chip chip--data">📖 Kurikulum</div>
+      <div class="chip chip--data">📝 Mata Kuliah</div>
+      <div class="chip chip--data">🏫 Kelas Kuliah</div>
+      <div class="chip chip--data">📋 KRS</div>
+      <div class="chip chip--data">💯 Nilai</div>
+      <div class="chip chip--data">📅 Kehadiran</div>
+      <div class="chip chip--data">🎓 Kelulusan</div>
+      <div class="chip chip--data">+ lainnya</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== DOWNLOAD / CTA ===== -->
+<section class="section section--alt" id="download">
+  <div class="container">
+    <div class="download-cta">
+      <div class="download-cta__content">
+        <span class="eyebrow">Mulai Sekarang</span>
+        <h2>Gratis. Selamanya.</h2>
+        <p>
+          Tidak ada trial, tidak ada freemium, tidak ada "hubungi sales".
+          Download, deploy, pakai. Kalau butuh bantuan, komunitas ada.
+        </p>
+        <div class="download-cta__buttons">
+          <a href="https://github.com" class="btn btn--primary btn--lg" target="_blank" rel="noopener">
+            ⬇️ Download via GitHub
+          </a>
+          <a href="https://github.com" class="btn btn--ghost btn--lg" target="_blank" rel="noopener">
+            📖 Dokumentasi
+          </a>
+        </div>
+      </div>
+      <div class="download-cta__code">
+        <div class="code-block">
+          <div class="code-block__header">
+            <span class="code-block__dot"></span>
+            <span class="code-block__dot"></span>
+            <span class="code-block__dot"></span>
+            <span class="code-block__label">terminal</span>
+          </div>
+          <pre><code><span class="c-gray"># Clone repo</span>
+<span class="c-green">git clone</span> https://github.com/yourorg/open-feeder.git
+
+<span class="c-gray"># Masuk folder</span>
+<span class="c-green">cd</span> open-feeder
+
+<span class="c-gray"># Jalankan dengan Docker</span>
+<span class="c-green">docker compose</span> up -d
+
+<span class="c-gray"># Buka di browser</span>
+<span class="c-blue">→</span> http://localhost:8080</code></pre>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="section" id="faq">
+  <div class="container">
+    <div class="section__header">
+      <span class="eyebrow">FAQ</span>
+      <h2>Pertanyaan yang sering muncul.</h2>
+    </div>
+    <div class="faq">
+      <details class="faq__item">
+        <summary>Benar-benar gratis? Tanpa biaya tersembunyi?</summary>
+        <p>Ya. Lisensi MIT — bebas pakai, modifikasi, distribusi, bahkan untuk komersial. Tidak ada batasan fitur, tidak ada "enterprise version", tidak ada phone home. Kode full di GitHub.</p>
+      </details>
+      <details class="faq__item">
+        <summary>Kampus kami kecil, bisa pakai?</summary>
+        <p>Bisa. Open Feeder dirancang untuk semua kampus — PTN, PTS, politeknik, akademi, sekolah vokasi. Self-hosted, jalan di server 2GB RAM. Tidak perlu tim IT besar.</p>
+      </details>
+      <details class="faq__item">
+        <summary>Apakah Open Feeder menggantikan Neo Feeder?</summary>
+        <p>Tidak. Open Feeder adalah <strong>jembatan</strong> antara data kampus (Excel/SIAKAD) dan Neo Feeder (gerbang resmi DIKTI). Neo Feeder tetap dipakai — Open Feeder bantu import & validasi sebelum dikirim ke sana.</p>
+      </details>
+      <details class="faq__item">
+        <summary>SIAKAD kampus kami beda format, tetap bisa?</summary>
+        <p>Bisa. Open Feeder netral terhadap SIAKAD apapun. Mapping field Excel → Neo Feeder bisa dikonfigurasi. Tidak lock-in ke SIAKAD tertentu.</p>
+      </details>
+      <details class="faq__item">
+        <summary>Data kampus aman?</summary>
+        <p>Ya. Self-hosted — data tidak keluar ke pihak ketiga. Kredensial Neo Feeder disimpan terenkripsi. Tidak ada telemetry, tidak ada tracking.</p>
+      </details>
+      <details class="faq__item">
+        <summary>Bisa kontribusi ke proyek ini?</summary>
+        <p>Tentu. Open source = komunitas. Fork, PR, buka issue, perbaiki dokumentasi, tambah template. Lihat <code>CONTRIBUTING.md</code> di repo.</p>
+      </details>
+      <details class="faq__item">
+        <summary>Ada MCP server-nya juga?</summary>
+        <p>Ya. Open Feeder bisa jalan sebagai MCP server — jadi AI agent (Claude, dll) bisa panggil tools-nya via chat. Operator cukup chat: "sync data KRS", AI handle sisanya.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__brand">
+      <div class="footer__logo">⚡ Open<span class="text-primary">Feeder</span></div>
+      <p>Tools open source untuk demokratisasi pelaporan PDDIKTI. Dibuat untuk kampus Indonesia.</p>
+      <div class="footer__license">
+        <span class="badge badge--green">MIT License</span>
+        <span class="badge badge--blue">100% Open Source</span>
+      </div>
+    </div>
+    <div class="footer__links">
+      <div class="footer__col">
+        <h4>Produk</h4>
+        <a href="#fitur">Fitur</a>
+        <a href="#cara-kerja">Cara Kerja</a>
+        <a href="#download">Download</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <div class="footer__col">
+        <h4>Open Source</h4>
+        <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://github.com" target="_blank" rel="noopener">Dokumentasi</a>
+        <a href="https://github.com" target="_blank" rel="noopener">Kontribusi</a>
+        <a href="https://github.com" target="_blank" rel="noopener">License</a>
+      </div>
+      <div class="footer__col">
+        <h4>Komunitas</h4>
+        <a href="#" target="_blank" rel="noopener">Discord</a>
+        <a href="#" target="_blank" rel="noopener">Telegram</a>
+        <a href="https://github.com" target="_blank" rel="noopener">Issues</a>
+        <a href="https://github.com" target="_blank" rel="noopener">Discussions</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <div class="container">
+      <p>© 2026 Open Feeder. Open source under MIT License. Dibuat dengan ❤️ untuk kampus Indonesia.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
